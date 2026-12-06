@@ -1,1 +1,1 @@
-![banner](banner.png)
+![banner](banner-m.png)
